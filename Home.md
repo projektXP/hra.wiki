@@ -1,7 +1,6 @@
 Technológie
-- python
 - grafika - pygame
-- testy - python unittest
+- testy - [python unittest](https://docs.python.org/3.4/library/unittest.html)
 
 XP
 - programujeme po dvojiciach, dvojica je zodpovedná za svoje tasky a ich dokončenie do deadlajnu
@@ -12,10 +11,5 @@ Komunikácia
 - github: diskusie ku issues
 - najbližšie stretko: 15:30, 4.4. - I-H6
 
-- metafora: hra
-- stories:
+Github workflow 
 
-### 1. verzia, do **10.4.**
-- hra sa zatiaľ odohráva iba v 1 miestnosti
-
-Github workflow TODO
