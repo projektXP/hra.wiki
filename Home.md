@@ -11,5 +11,6 @@ Komunikácia
 - github: diskusie ku issues
 - najbližšie stretko: 15:30, 4.4. - I-H6
 
-Github workflow 
-
+Kód
+- názvy, komentáre v angličtine
+- PEP8 - PyCharm checkuje automaticky
