@@ -9,7 +9,7 @@ XP
 Komunikácia
 - facebook: všeobecné otázky, organizácia
 - github: diskusie ku issues
-- najbližšie stretko: 15:30, 4.4. - I-H6
+- najbližšie stretko: 15:00, 11.4. - I-H6
 
 Kód
 - názvy, komentáre v angličtine
